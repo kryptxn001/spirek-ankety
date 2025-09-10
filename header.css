@@ -1,0 +1,28 @@
+header {
+    display: flexbox;
+    background-color: rgb(202, 202, 202);
+    color:  black;
+    position: fixed;
+    left: 0;
+    right: 0;
+    padding: min(10px, 5%);
+    font-size: large;
+    overflow: hidden;
+}
+
+header a {
+    color: black;
+    font-weight: bolder;
+    text-decoration: none;
+    padding: 5px;
+    background-color: rgb(228, 228, 228);
+    justify-self: flex-start;
+}
+
+header a:hover {
+    filter: invert(100%);
+}
+
+
+
+

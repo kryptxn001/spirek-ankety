@@ -1,0 +1,63 @@
+.not-logged-in {
+    background-color: rgb(255, 58, 58);
+    color:  white;
+    position: fixed;
+    text-align: center;
+    left: 0;
+    right: 0;
+    padding: min(20px, 5%);
+    font-size: large;
+}
+
+.not-logged-in a {
+    color: rgb(192, 192, 255);
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+form {
+    background-color: rgb(214, 214, 214);
+    padding: 15px;
+    border-radius: 10px;
+    width: 250px;
+}
+
+.poll_title {
+    font-weight: bolder;
+}
+
+.flex-poll-container {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    margin: 5px;
+}
+
+.poll_submit_btn {
+    position: inherit;
+    background-color: aliceblue;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 10px;
+    color: black;
+    width: 100%;
+    transition: 0.1s;
+}
+
+.poll_submit_btn:hover {
+    filter: invert(100%);
+}
+
+.poll_submit_btn:disabled {
+    opacity: 0.5;
+}
+
+@media only screen and (max-width: 600px) {
+  form {
+    width: 90%;
+  }
+}
